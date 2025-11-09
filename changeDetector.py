@@ -1,4 +1,4 @@
-# Minhas Kamal (minhaskamal024@gmail.com)
+# Minhas Kamal (null.@gmail.com)
 # 31 Mar 24
 
 import time
